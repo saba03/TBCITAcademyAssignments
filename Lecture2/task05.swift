@@ -4,7 +4,7 @@ import Playgrounds
     var test: String? = nil
 
     if let unwrappedtest = test {
-        print(test)
+        print(unwrappedtest)
     } else {
         print("ცარიელია")
     }
